@@ -6,7 +6,7 @@
 
 支持 **macOS (Apple Silicon)** · **Windows 10/11 (免安装)** · **Agent 远程 MCP (全平台)**
 
-[![官网与下载站](https://img.shields.io/badge/官网与极速下载站-点击访问-22c55e?style=for-the-badge)](http://3.26.99.84/claude-env/)
+[![官网与下载站](https://img.shields.io/badge/官网与极速下载站-点击访问-22c55e?style=for-the-badge)](https://myxsf.top/claude-env/)
 [![GitHub Release](https://img.shields.io/badge/Release-v3.0.0-38bdf8?style=for-the-badge)](https://github.com/myxsf/ClaudeEnvKit/releases/latest)
 [![QQ群](https://img.shields.io/badge/官方交流与卡密QQ群-1042126832-f59e0b?style=for-the-badge)](#获取专属卡密一卡双通)
 
@@ -26,13 +26,13 @@
 
 ## 官方下载网站与直链
 
-> **产品官网（支持系统自动识别 + 图文教程）：** http://3.26.99.84/claude-env/
+> **产品官网（支持系统自动识别 + 图文教程）：** https://myxsf.top/claude-env/
 
 | 版本 | 适用平台 | 体积 | 官网极速下载 | GitHub Release 下载 |
 |---|---|---:|---|---|
-| **macOS 原生桌面版** | macOS Apple Silicon (M1–M4) | 70 KB | [官网下载](http://3.26.99.84/claude-env/download/ClaudeEnvKit-macOS.zip) | [GitHub 下载](https://github.com/myxsf/ClaudeEnvKit/releases/latest/download/ClaudeEnvKit-macOS.zip) |
-| **Windows 免安装版** | Windows 10 / 11（免装 Python） | 28 KB | [官网下载](http://3.26.99.84/claude-env/download/ClaudeEnvKit-Windows.zip) | [GitHub 下载](https://github.com/myxsf/ClaudeEnvKit/releases/latest/download/ClaudeEnvKit-Windows.zip) |
-| **Agent 远程 MCP 客户包** | Cursor / Claude Code / Codex / 全平台 | 6 KB | [官网下载](http://3.26.99.84/claude-env/download/claude-env-kit-Agent-MCP.zip) | [GitHub 下载](https://github.com/myxsf/ClaudeEnvKit/releases/latest/download/claude-env-kit-Agent-MCP.zip) |
+| **macOS 原生桌面版** | macOS Apple Silicon (M1–M4) | 70 KB | [官网下载](https://myxsf.top/claude-env/download/ClaudeEnvKit-macOS.zip) | [GitHub 下载](https://github.com/myxsf/ClaudeEnvKit/releases/latest/download/ClaudeEnvKit-macOS.zip) |
+| **Windows 免安装版** | Windows 10 / 11（免装 Python） | 28 KB | [官网下载](https://myxsf.top/claude-env/download/ClaudeEnvKit-Windows.zip) | [GitHub 下载](https://github.com/myxsf/ClaudeEnvKit/releases/latest/download/ClaudeEnvKit-Windows.zip) |
+| **Agent 远程 MCP 客户包** | Cursor / Claude Code / Codex / 全平台 | 6 KB | [官网下载](https://myxsf.top/claude-env/download/claude-env-kit-Agent-MCP.zip) | [GitHub 下载](https://github.com/myxsf/ClaudeEnvKit/releases/latest/download/claude-env-kit-Agent-MCP.zip) |
 
 *(也可以直接在本仓库的 [`downloads/`](./downloads/) 目录或 [Releases](https://github.com/myxsf/ClaudeEnvKit/releases) 页面获取全部压缩包。)*
 
@@ -68,7 +68,7 @@
 ### 三、Agent 远程 MCP 接入方法（Cursor / Claude Code / Codex 等）
 
 1. 下载并解压 `claude-env-kit-Agent-MCP.zip`。
-2. 把解压后的文件夹喂给你的 AI Agent（或按压缩包内 `README.md` 将 MCP 地址 `http://3.26.99.84/claude-env-mcp` 与你的 `Bearer cek_...` 填入 MCP 配置）。
+2. 把解压后的文件夹喂给你的 AI Agent（或按压缩包内 `README.md` 将 MCP 地址 `https://myxsf.top/claude-env-mcp` 与你的 `Bearer cek_...` 填入 MCP 配置）。
 3. 同一张卡密即可在 Windows / macOS / Linux 下驱动 Agent 自动完成环境排查、架构选型与合规核验。
 
 ---
@@ -98,7 +98,7 @@
 ## 获取专属卡密（一卡双通）
 
 - **官方交流与卡密获取 QQ 群**：**`1042126832`**
-- **官方宣传与下载网站**：http://3.26.99.84/claude-env/
+- **官方宣传与下载网站**：https://myxsf.top/claude-env/
 
 ---
 
